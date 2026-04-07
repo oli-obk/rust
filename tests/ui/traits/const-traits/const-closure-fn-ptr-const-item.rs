@@ -2,7 +2,7 @@
 
 // Regression test for https://github.com/rust-lang/rust/issues/155803
 
-#![feature(const_closures, const_trait_impl)]
+#![feature(const_closures)]
 
 const F: fn() -> i32 = const || 42;
 

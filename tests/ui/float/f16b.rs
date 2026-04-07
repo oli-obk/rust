@@ -8,7 +8,7 @@
 //@ compile-flags: --check-cfg=cfg(target_has_reliable_f16b) -Copt-level=3
 //@ run-pass
 
-#![feature(f16b, const_trait_impl, cfg_target_has_reliable_f16b)]
+#![feature(f16b, cfg_target_has_reliable_f16b)]
 #![cfg_attr(target_has_reliable_f16b, feature(const_cmp))]
 
 extern crate core;

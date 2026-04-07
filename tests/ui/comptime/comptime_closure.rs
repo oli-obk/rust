@@ -7,7 +7,7 @@ const _: () = {
 
     // FIXME(comptime): closures should work, too.
     f();
-    //~^ ERROR: cannot call non-const closure in constants
+    //~^ ERROR: const Fn()` is not satisfied
 };
 
 fn main() {}
